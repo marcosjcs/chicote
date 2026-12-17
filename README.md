@@ -12,7 +12,7 @@
 
 O chicote é grátis para sempre. O pedágio é outro, e não custa nada:
 
-1. Seguir o **[@mongarde_](https://x.com/mongarde_)** no X.
+1. Seguir o **[@mongarde](https://x.com/mongarde)** no X.
 2. Cadastrar o seu projeto no ranking do **[mamaevireidev.com.br](https://mamaevireidev.com.br)**.
 3. Dar uma força ao **[Clara Finance](https://github.com/cesaroeduardo/clara-finance?utm_source=mamaevireidev&utm_medium=ranking&utm_campaign=clara-finance&mvd_cid=zVTQdltE9CLQS7Yf)**, projeto de um amigo (uma estrela já ajuda).
 4. Entrar na **[comunidade do X no WhatsApp](https://chat.whatsapp.com/GBKvnYBUEaaBqsJtzibh4r?s=cl&p=i&iam=2)**.
@@ -121,11 +121,11 @@ Then, in a new Claude Code session: `/chicote <tell the story: what it is, who b
 
 The instructions are in Portuguese; it answers in the user's language.
 
-**The toll** (free, but please): follow [@mongarde_](https://x.com/mongarde_) on X, list your project on [mamaevireidev.com.br](https://mamaevireidev.com.br) and star a friend's project, [Clara Finance](https://github.com/cesaroeduardo/clara-finance?utm_source=mamaevireidev&utm_medium=ranking&utm_campaign=clara-finance&mvd_cid=zVTQdltE9CLQS7Yf).
+**The toll** (free, but please): follow [@mongarde](https://x.com/mongarde) on X, list your project on [mamaevireidev.com.br](https://mamaevireidev.com.br) and star a friend's project, [Clara Finance](https://github.com/cesaroeduardo/clara-finance?utm_source=mamaevireidev&utm_medium=ranking&utm_campaign=clara-finance&mvd_cid=zVTQdltE9CLQS7Yf).
 
 ---
 
-MIT · feito por [@mongarde_](https://x.com/mongarde_)
+MIT · feito por [@mongarde](https://x.com/mongarde)
 
 ## Bugs e PRs
 
